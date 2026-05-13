@@ -1,0 +1,1 @@
+['Added 1000.0', 'Added item monitor', 'Added item laptop']
